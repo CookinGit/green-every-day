@@ -4,4 +4,4 @@ A hub for a daily project-building series: one new repository and project every 
 
 ## Daily projects
 
-- **Day 1 — 1st Day GitHub Rating:** 
+- **Day 1 — 1st Day GitHub Rating:** https://github.com/CookinGit/1st-day-github-rating
