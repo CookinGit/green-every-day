@@ -6,3 +6,4 @@ A hub for a daily project-building series: one new repository and project every 
 
 - **Day 1 — GitHub Rating:** https://github.com/CookinGit/1st-day-github-rating
 - **Day 2 - Productivity App:** https://github.com/CookinGit/Productivity-app
+- **Day 3 - FPS Game:** https://github.com/CookinGit/fps-game
